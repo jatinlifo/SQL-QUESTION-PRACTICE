@@ -116,7 +116,7 @@ insert into MovieRating (movie_id, user_id, rating, created_at) values ('3', '2'
 
 /* 
 part 1 find user 
-    user_id to movie rating
+    user_id to movie rating 
 
     1 -> [3, 5, 3] = 3
     2 -> [4, 2, 4] = 3
@@ -147,7 +147,7 @@ part 2 find movie highest average rating
     3 -> Joker 
 
     if Frozen < Joker return Frozen
-    else Joker
+    else Joker.
 
 */
 
